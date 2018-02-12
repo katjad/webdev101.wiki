@@ -7,3 +7,9 @@ This is a list of some of the languages, courses and projects people are working
 ## JS101 App 
 
 ## Ansible
+
+## FreeCodeCamp JS Algorithms
+
+## Team Treehouse JS track
+
+## OOP in Python
